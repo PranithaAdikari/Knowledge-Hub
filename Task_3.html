@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Base</title>
+    <link rel="stylesheet" href="Task_3_style.css">
+</head>
+<body>
+
+<header>
+    <h1>Knowledge Hub</h1>
+    <p>Quiz + API + Responsive Design</p>
+</header>
+
+<nav>
+    <a href="#quiz">Quiz</a>
+    <a href="#api">Get Joke</a>
+</nav>
+
+<main>
+
+<section id="quiz" class="card">
+    <h2>Quick Quiz</h2>
+
+    <p id="question">Question comes here</p>
+
+    <div id="answers"></div>
+
+    <button onclick="nextQuestion()">Next Question</button>
+
+    <p id="score"></p>
+</section>
+
+
+<section id="api" class="card">
+    <h2>Random Joke Generator</h2>
+
+    <button onclick="getJoke()">Fetch Joke</button>
+
+    <p id="joke">Click the button to load a joke.</p>
+</section>
+
+</main>
+
+<script src="Task_3_script.js"></script>
+</body>
+</html>
